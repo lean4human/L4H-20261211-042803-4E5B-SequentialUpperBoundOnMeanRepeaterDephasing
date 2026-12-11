@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At length nine the denominator inside the exponential is positive. It stays positive at every larger finite length.",
+      "clause": "physical-model",
+      "conclusion": "The target uses the resulting common success probability in the geometric weights and in the denominator of the sequential mean.",
+      "definitions": "The distance divided by the segment count gives the segment length in the attenuation law. Unit link efficiency leaves only the exponential attenuation factor.",
+      "dependencies": "Equation fifty-seven supplies the attenuation model. Table One supplies the attenuation length. Both comparison tables state the unit values.",
+      "hypotheses": "The two tables use the same unit link efficiency and initial dephasing fidelity. Deterministic swapping and the absence of a cutoff are fixed by the recurrences and probability law.",
+      "nonvacuity": "The negative real exponent ensures that both success and failure probabilities are strictly positive.",
+      "quantifiers": "The exponential probability is defined for each permitted segment count, using equal segments of the fixed total distance.",
+      "scope_and_credit": "Kamin, Shchukin, Schmidt, and van Loock chose the common fixed-distance model for the two tables. The target specializes to that model.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Eight is excluded by the extrapolation threshold. An immediate success has zero failures and readiness time one.",
+      "clause": "segment-count-and-ready-times",
+      "conclusion": "The ordered positive list is the input to the complete earliest-swap run for that outcome.",
+      "definitions": "Taking the successor converts each failure count to a positive attempt count. The resulting list retains segment order.",
+      "dependencies": "The paper’s second section defines positive attempt counts including the successful attempt.",
+      "hypotheses": "The model counts the successful trial. Parallel distribution starts simultaneously, so each attempt count gives its segment readiness time.",
+      "nonvacuity": "The all-zero failure vector exists. Every outcome creates a list of exactly the permitted segment count.",
+      "quantifiers": "The outer quantifier covers every natural segment count greater than eight. Each outcome has one natural coordinate for each segment.",
+      "scope_and_credit": "The original authors extrapolate to lengths above eight. The table entries at eighty, eight hundred, and eight thousand illustrate the range.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero failures the exponent is zero and the individual mass is the success probability.",
+      "clause": "independent-geometric-weights",
+      "conclusion": "The product weight times the real cast of the accumulated swap cost is the summand for the parallel mean.",
+      "definitions": "Each mass is success probability times failure probability raised to the failure count. Their product encodes independence.",
+      "dependencies": "The paper’s second section supplies independent geometric counts. Mathlib supplies finite products and real countable sums.",
+      "hypotheses": "All segments of the equal-length chain have the same positive success probability. Each segment stops at its first success.",
+      "nonvacuity": "Each geometric marginal has unit mass. Their finite product is a joint probability law.",
+      "quantifiers": "Each cost is weighted for a complete failure vector. Every segment index occurs exactly once in the product.",
+      "scope_and_credit": "The atomwise weights encode the original segment law for every tie policy.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A two-entry list has one available pair. A one-entry list terminates. Equal pair entries incur zero cost.",
+      "clause": "earliest-swap-recurrence",
+      "conclusion": "The run fold takes each step on the updated list and adds its charge, implementing the source parallel cost.",
+      "definitions": "A merge retains the other entries and substitutes the larger ready time. The maximum minus the minimum is the absolute difference.",
+      "dependencies": "Equation thirty-eight specifies the least-maximum rule and the recurrence. Each valid merge reduces the list length by one.",
+      "hypotheses": "The chosen pair minimizes its maximum ready time. Its index test ensures that both entries exist.",
+      "nonvacuity": "With at least two entries a minimum exists among the finitely many adjacent pair maxima.",
+      "quantifiers": "The chosen index and every competing index range over the valid adjacent pairs of the current list.",
+      "scope_and_credit": "The source defines the greedy and minimum costs separately. The fixed Trureturing result identifies them for every complete greedy history.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Valid merges from length nine or greater remove one entry at a time and stop at a singleton. Unfinished histories fail completeness.",
+      "clause": "ties-and-complete-histories",
+      "conclusion": "The comparison applies to each admissible assignment, even when multiple pairs share the least maximum.",
+      "definitions": "A complete run consists of successive earliest adjacent swaps and ends at a list of length at most one.",
+      "dependencies": "The paper permits arbitrary tied minima in the discussion of equation thirty-eight. The fixed theorem gives the same accumulated cost for all such runs on each list.",
+      "hypotheses": "Equality in the minimum test permits any tied index. The assignment can use the entire readiness vector.",
+      "nonvacuity": "Repeatedly selecting the least index among minimizers gives a complete run for every outcome.",
+      "quantifiers": "The target quantifies over all assignments of histories to failure vectors. Completeness applies separately to every vector.",
+      "scope_and_credit": "The source tie convention is preserved. Equal pointwise costs also make the mean independent of any auxiliary tie randomization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first segment contributes no term. The natural subtraction represents a positive difference because the count exceeds eight.",
+      "clause": "fully-sequential-mean",
+      "conclusion": "The right-hand side is the segment count minus one divided by the common probability. Lean casts the natural subtraction to a real number.",
+      "definitions": "The sequential total sums the positive attempt counts from the second through the last segment. Each mean is the reciprocal of the common success probability.",
+      "dependencies": "Equation twenty-five defines the sequential cost and page twenty-eight gives its mean. The target uses this evaluated value.",
+      "hypotheses": "Distribution proceeds from the left end. Every new success after the first triggers an immediate deterministic swap under the same time-step convention.",
+      "nonvacuity": "The probability is positive and there are finitely many terms, yielding a finite positive sequential mean.",
+      "quantifiers": "The reference mean uses the same segment count and per-attempt success probability as the parallel scheme.",
+      "scope_and_credit": "The comparison uses Tables Three and Four. Appendix F changes endpoint measurement and the effective dephasing coefficient.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Nine begins the quantified range. For eighty, eight hundred, and eight thousand the original table displays rounded strict upper bounds.",
+      "clause": "finite-strict-mean-bound",
+      "conclusion": "Both conjuncts are required. The parallel cost is summable and its mean is strictly smaller than the evaluated sequential mean.",
+      "definitions": "Summability expresses integrability of the nonnegative weighted cost. The real series sum is its mean.",
+      "dependencies": "The paper extrapolates the strict ordering observed at four and eight and displays strict bounds in Table Four. Fixed pointwise optimality supplies the parallel interpretation.",
+      "hypotheses": "Both schemes use the fixed total distance, equal segments, deterministic swapping and the same time-step convention.",
+      "nonvacuity": "There are admissible complete histories and the weights define a normalized probability law. The sequential threshold is finite.",
+      "quantifiers": "For every allowed length and complete tie-policy assignment, the series ranges over all independent segment outcomes.",
+      "scope_and_credit": "The original authors propose the mean bound in their first preprint version. Exponential moments, key fractions, and key rates are separate claims.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "33a05b8c428da02c8e71eb254770030f5a19230783145a1f56c705bbcceae5ff",
+  "repository": "lean4human/L4H-20261211-042803-4E5B-SequentialUpperBoundOnMeanRepeaterDephasing",
+  "reviewer_operation": "site-review-d4An_HBQF0_ZlWR4RZttWgp4j9BU6-stohZv5y91Qkw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The request accounts for the physical model, chain length, positive attempt counts, joint geometric probabilities, valid swap steps and their costs, complete tie policies, the evaluated sequential mean, and both finiteness and strict comparison. Page thirty extrapolates the strict ordering observed at four and eight segments. Table Four uses strict upper bounds for average total dephasing. Equation forty-one is a separate pointwise optimality question answered by the fixed upstream Lean theorem. The authors discuss other observables separately after the mean extrapolation.",
+  "source_digest": "5cbca0d60b9d2229c34d4c44474689f50babff7a8df15eba21b99c0895a33adb",
+  "target_id": "proposition"
+}

@@ -24,6 +24,30 @@
           "value": "该比较在相同距离和链路效率下，为两种分发方案的平均总退相位给出严格的大小关系。"
         }
       },
+      "review": {
+        "boundary_cases": "The first included chain length is nine. Zero failures gives one attempt. Equal pair maxima are accepted, equal ready times give zero swap charge, and a one-entry list terminates the history.",
+        "correspondence": {
+          "conclusion": "The real series of costs weighted by the joint geometric law is summable and its sum is strictly below the fully sequential mean, namely the segment count minus one divided by the success probability.",
+          "correspondence": "The eligible index test and least pair maximum encode the source recurrence for earliest swaps. The cost fold accumulates the charges. The finite product gives the joint atom probability on all segment failure counts, and the countable sum of the cost times this weight gives the mean.",
+          "definitions": "An outcome records the nonnegative failures on each segment before its first success. Its readiness list uses the successor of each failure count. A complete earliest-pair history merges a valid adjacent pair by taking its maximum and charges the absolute difference at each step.",
+          "hypotheses": "The segment count is a natural number greater than eight. The fixed total distance is eight hundred kilometers, each segment has equal length, the attenuation length is twenty-two kilometers, link efficiency and initial dephasing fidelity are one, swaps succeed deterministically, and there is no storage cutoff. Segment attempts follow a common independent geometric law.",
+          "reviewer": "site-review-d4An_HBQF0_ZlWR4RZttWgp4j9BU6-stohZv5y91Qkw",
+          "scope": "The comparison uses the mean total dephasing in elementary time steps from Tables Three and Four. The fixed Trureturing declaration identifies the greedy and optimal costs for each parallel readiness list. The subsequent extrapolations for the exponential moments and the secret key fraction are separate source claims.",
+          "source_statement": "The 2022 preprint on page thirty extrapolates the lower mean observed at four and eight segments to segment counts above eight. Table Four on page thirty-one records the comparison in the average total dephasing row with strict upper bounds."
+        },
+        "dependencies": "The source model is fixed by the independent attempt counts, the sequential dephasing sum, the earliest adjacent-pair recurrence, and the attenuation law. The pointwise result for every complete greedy run supplies the reading of optimal in the parallel scheme. The frozen file imports Mathlib.",
+        "domains": "Natural numbers index the chain length, the segment failures, and the swap positions. Each ready time is a positive integer. The probability and weighted expectation are real numbers.",
+        "evidence": {
+          "audit_sha256": "52fa0199022b856a384d188a90849b61e64cacb1c96dc763ba41ab8b2530c9eb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "33a05b8c428da02c8e71eb254770030f5a19230783145a1f56c705bbcceae5ff"
+        },
+        "nonvacuity": "For every finite ready list of length at least two the nonempty set of adjacent pairs has a least maximum. Each legal merge removes exactly one entry, so selecting the least index among the minimizers produces a complete history for every outcome. The success probability lies strictly between zero and one at every permitted length.",
+        "preparer": "site-publication-227ce943a2cb0f62c3ceff62fc2fa2336e1db85c",
+        "reviewer": "site-review-d4An_HBQF0_ZlWR4RZttWgp4j9BU6-stohZv5y91Qkw",
+        "source_sha256": "5cbca0d60b9d2229c34d4c44474689f50babff7a8df15eba21b99c0895a33adb",
+        "target_digest": "c61260a844a662d81410710457110851c99f01eefb0049852ee04ebf84605c13"
+      },
       "source": {
         "authors": [
           "Lars Kamin",
@@ -37,7 +61,7 @@
         "revision": "227ce943a2cb0f62c3ceff62fc2fa2336e1db85c",
         "sha256": "5cbca0d60b9d2229c34d4c44474689f50babff7a8df15eba21b99c0895a33adb"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "c61260a844a662d81410710457110851c99f01eefb0049852ee04ebf84605c13"
     }
   }
