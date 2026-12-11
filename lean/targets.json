@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-042803-4E5B-SequentialUpperBoundOnMeanRepeaterDephasing",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each integer $n>8$, let $N_1,\\ldots,N_n$ be independent geometric numbers of attempts with success probability $p_n$, counting the successful attempt. Thus $\\Pr(N_i=k)=p_n(1-p_n)^{k-1}$ for $k=1,2,\\ldots$.\n\nIn the parallel scheme, start with the ready times $(N_1,\\ldots,N_n)$. At each step choose an adjacent pair $(a,b)$ with the least value of $\\max(a,b)$ among the current adjacent pairs. Charge $|a-b|$ and replace the pair by $\\max(a,b)$. Continue until a single entry remains, and let $\\widetilde D_n$ be the sum of the charges. The selection among ties can depend on the ready times.\n\nIn the fully sequential scheme, generate segments from left to right and swap immediately upon each new success after the first one. Its total dephasing is $D_n^{\\mathrm{seq}}=\\sum_{i=2}^n N_i$, with mean $(n-1)/p_n$.\n\nThe extrapolation in the mean-dephasing row of Table Four asserts that for every such $n$ and every choice among ties, the parallel mean is finite and\n$$\n\\mathbb E[\\widetilde D_n]<\\mathbb E[D_n^{\\mathrm{seq}}]=\\frac{n-1}{p_n}.\n$$",
+          "title": "Sequential upper bound on mean dephasing for an earliest-swapping repeater",
+          "value": "The comparison gives a strict benchmark for the mean accumulated dephasing across two distribution schedules at the same distance and link efficiency."
+        },
+        "zh": {
+          "statement": "对每个整数 $n>8$，设 $N_1,\\ldots,N_n$ 是相互独立、成功概率为 $p_n$ 的几何尝试次数，计入成功的那次尝试。于是 $\\Pr(N_i=k)=p_n(1-p_n)^{k-1}$，其中 $k=1,2,\\ldots$。\n\n并行方案以就绪时间 $(N_1,\\ldots,N_n)$ 为初始列表。每一步在当前相邻对中选取使 $\\max(a,b)$ 最小的一对 $(a,b)$，计入代价 $|a-b|$，再用 $\\max(a,b)$ 替换这对。继续至列表只剩一项，记代价总和为 $\\widetilde D_n$。并列时的选择可以依赖就绪时间。\n\n完全顺序方案从左到右逐段分发，每次在首段之后有新段就绪时立即交换。其总退相位为 $D_n^{\\mathrm{seq}}=\\sum_{i=2}^n N_i$，均值为 $(n-1)/p_n$。\n\n表四关于平均退相位的外推主张，对每个这样的 $n$ 和任意并列选择，并行方案的均值有限，且\n$$\n\\mathbb E[\\widetilde D_n]<\\mathbb E[D_n^{\\mathrm{seq}}]=\\frac{n-1}{p_n}.\n$$",
+          "title": "最早交换中继器平均退相位的顺序方案上界",
+          "value": "该比较在相同距离和链路效率下，为两种分发方案的平均总退相位给出严格的大小关系。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Lars Kamin",
+          "Evgeny Shchukin",
+          "Frank Schmidt",
+          "Peter van Loock"
+        ],
+        "locator": "Page thirty, the paragraph beginning For the average total dephasing after Table Three in Section Five, subsection E, part two, and page thirty-one, the average total dephasing row of Table Four.",
+        "path": "README.md",
+        "prior_credit": "Lars Kamin, Evgeny Shchukin, Frank Schmidt, and Peter van Loock reported the comparison for four and eight segments and extrapolated it to larger chains in the first version of their preprint.",
+        "revision": "227ce943a2cb0f62c3ceff62fc2fa2336e1db85c",
+        "sha256": "5cbca0d60b9d2229c34d4c44474689f50babff7a8df15eba21b99c0895a33adb"
+      },
+      "state": "preparing",
+      "target_digest": "c61260a844a662d81410710457110851c99f01eefb0049852ee04ebf84605c13"
+    }
+  }
 }
